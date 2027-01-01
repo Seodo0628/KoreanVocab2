@@ -1,10 +1,10 @@
 {
-  "versionCode": 1438,
-  "versionName": "1.4.3.8",
-  "tag": "v1438",
+  "versionCode": 1439,
+  "versionName": "1.4.3.9",
+  "tag": "v1439",
   "prerelease": false,
-  "apkUrl": "https://github.com/Seodo0628/KoreanVocab2/releases/download/v1438/KoreanVocab2-1438.apk",
-  "sha256": "22d5fd432db09c19eea4172cc1201686868a8d705f99790aa3ec4b69d5fb2b0e",
-  "size": 131331239,
-  "notes": "v1438 更新\n\n• 与 v1437 使用同一正式签名密钥，可直接覆盖升级，学习数据保留。\n• 用于验证应用内自动更新链路（检查更新 → 下载 → 校验 → 安装）。"
+  "apkUrl": "https://github.com/Seodo0628/KoreanVocab2/releases/download/v1439/KoreanVocab2-1439.apk",
+  "sha256": "28a2152a22fd74106868ef47329321782ca3be9ee0c42b04924403b1413a1102",
+  "size": 131906263,
+  "notes": "v1439 更新\n\n• 关于页顶部横幅更换为「系统更新完成」狮子插画。\n• 与上一版使用同一正式签名密钥，可直接覆盖更新，学习数据保留。"
 }
