@@ -1,10 +1,10 @@
 {
-  "versionCode": 1439,
-  "versionName": "1.4.3.9",
-  "tag": "v1439",
+  "versionCode": 1440,
+  "versionName": "1.4.3.10",
+  "tag": "v1440",
   "prerelease": false,
-  "apkUrl": "https://github.com/Seodo0628/KoreanVocab2/releases/download/v1439/KoreanVocab2-1439.apk",
-  "sha256": "28a2152a22fd74106868ef47329321782ca3be9ee0c42b04924403b1413a1102",
-  "size": 131906263,
-  "notes": "v1439 更新\n\n• 关于页顶部横幅更换为「系统更新完成」狮子插画。\n• 与上一版使用同一正式签名密钥，可直接覆盖更新，学习数据保留。"
+  "apkUrl": "https://github.com/Seodo0628/KoreanVocab2/releases/download/v1440/KoreanVocab2-1440.apk",
+  "sha256": "d74eefa6e2a514d99ee5416021a8868451cab6bb8862d7e66b96a0f62815de09",
+  "size": 131906315,
+  "notes": "v1440 更新\n\n• 更新下载改为系统级后台下载：切到后台、锁屏、退出 App 都不会中断，断网可续传，下载完成会有系统通知。\n• 下载线路自动选择（GitHub 直连 / gh-proxy.com / ghproxy.net），失败自动换线路，不需要翻墙。\n• 下载中可直接点「后台下载」关闭弹窗，完成后回来点「立即安装」。\n• 与上一版使用同一正式签名密钥，可直接覆盖更新，学习数据保留。"
 }
