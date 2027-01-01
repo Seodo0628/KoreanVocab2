@@ -1,10 +1,10 @@
 {
-  "versionCode": 1440,
-  "versionName": "1.4.3.10",
-  "tag": "v1440",
+  "versionCode": 1442,
+  "versionName": "1.4.3.12",
+  "tag": "v1442",
   "prerelease": false,
-  "apkUrl": "https://github.com/Seodo0628/KoreanVocab2/releases/download/v1440/KoreanVocab2-1440.apk",
-  "sha256": "d74eefa6e2a514d99ee5416021a8868451cab6bb8862d7e66b96a0f62815de09",
-  "size": 131906315,
-  "notes": "v1440 更新\n\n• 更新下载改为系统级后台下载：切到后台、锁屏、退出 App 都不会中断，断网可续传，下载完成会有系统通知。\n• 下载线路自动选择（GitHub 直连 / gh-proxy.com / ghproxy.net），失败自动换线路，不需要翻墙。\n• 下载中可直接点「后台下载」关闭弹窗，完成后回来点「立即安装」。\n• 与上一版使用同一正式签名密钥，可直接覆盖更新，学习数据保留。"
+  "apkUrl": "https://github.com/Seodo0628/KoreanVocab2/releases/download/v1442/KoreanVocab2-1442.apk",
+  "sha256": "8e44e6cadb58f441b38d303fd679fef77341224ccf625922d71bc6427e24c62a",
+  "size": 131906319,
+  "notes": "v1442 更新\n\n• 赞赏弹层改用官方 GlasmioBottomSheet 玻璃面板与官方顶栏。\n• 修复「去微信扫一扫」点击无反应：不再调用微信未公开的扫码链接，改为自动保存赞赏码并打开微信，随后提示在微信「扫一扫 → 相册」中选择赞赏码。\n• 未安装微信时会在弹层内直接给出提示，不再静默无反应。\n• 与上一版使用同一正式签名密钥，可直接覆盖更新，学习数据保留。"
 }
