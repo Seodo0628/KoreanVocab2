@@ -1,10 +1,10 @@
 {
-  "versionCode": 1436,
-  "versionName": "1.4.3.6",
-  "tag": "v1436",
+  "versionCode": 1437,
+  "versionName": "1.4.3.7",
+  "tag": "v1437",
   "prerelease": false,
-  "apkUrl": "https://github.com/Seodo0628/KoreanVocab2/releases/download/v1436/KoreanVocab2-glasmio-aligned-1436.apk",
-  "sha256": "d5771f33e2fc4938526a51665d075fcc11459d60c6beb244af99cbed01581c73",
-  "size": 131346962,
-  "notes": "v1436 更新\n\n新增\n• 应用内更新：打开「关于 → 检查更新」即可检查并下载新版本，安装时按系统提示确认覆盖安装。\n• 启动时自动静默检查更新（可在「关于 → 自动检查更新」关闭；「接收预览版更新」可切换到预发布版本）。\n\n修复\n• 搜索结果页输入关键词后，结果行无法点击打开单词详情。\n• 词书中心、我的收藏页大标题左右边距不一致。"
+  "apkUrl": "https://github.com/Seodo0628/KoreanVocab2/releases/download/v1437/KoreanVocab2-1437.apk",
+  "sha256": "6301f7c6f4e90ab6bbff8b93a33d90b87d996384b27e2afd87643813f09ab65e",
+  "size": 131331239,
+  "notes": "v1437 更新\n\n重要\n• 正式版改用专属签名密钥，旧版本（1436 及更早）无法直接覆盖更新，需要卸载重装一次。此为最后一次签名切换，之后恢复无缝自动更新。\n\n修复与改进\n• 搜索结果页输入关键词后，结果行无法点击打开单词详情。\n• 词书中心、我的收藏页大标题左右边距不一致。\n• 应用内自动更新：新增检查、下载、校验与安装流程；启动静默检查（关于页可关闭）。"
 }
